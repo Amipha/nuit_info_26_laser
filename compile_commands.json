@@ -1,0 +1,206 @@
+<<<<<<< HEAD
+[]
+=======
+[
+  {
+    "file": "src/audio.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-I",
+      "include",
+      "-I",
+      "raylib/include",
+      "-Wall",
+      "-g",
+      "-MMD",
+      "-MP",
+      "-c",
+      "src/audio.c",
+      "-o",
+      "obj/audio.o"
+    ],
+    "directory": "/home/tibosavy/code/nuit_info_26",
+    "output": "obj/audio.o"
+  },
+  {
+    "file": "src/buff.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-I",
+      "include",
+      "-I",
+      "raylib/include",
+      "-Wall",
+      "-g",
+      "-MMD",
+      "-MP",
+      "-c",
+      "src/buff.c",
+      "-o",
+      "obj/buff.o"
+    ],
+    "directory": "/home/tibosavy/code/nuit_info_26",
+    "output": "obj/buff.o"
+  },
+  {
+    "file": "src/effects.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-I",
+      "include",
+      "-I",
+      "raylib/include",
+      "-Wall",
+      "-g",
+      "-MMD",
+      "-MP",
+      "-c",
+      "src/effects.c",
+      "-o",
+      "obj/effects.o"
+    ],
+    "directory": "/home/tibosavy/code/nuit_info_26",
+    "output": "obj/effects.o"
+  },
+  {
+    "file": "src/game.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-I",
+      "include",
+      "-I",
+      "raylib/include",
+      "-Wall",
+      "-g",
+      "-MMD",
+      "-MP",
+      "-c",
+      "src/game.c",
+      "-o",
+      "obj/game.o"
+    ],
+    "directory": "/home/tibosavy/code/nuit_info_26",
+    "output": "obj/game.o"
+  },
+  {
+    "file": "src/main.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-I",
+      "include",
+      "-I",
+      "raylib/include",
+      "-Wall",
+      "-g",
+      "-MMD",
+      "-MP",
+      "-c",
+      "src/main.c",
+      "-o",
+      "obj/main.o"
+    ],
+    "directory": "/home/tibosavy/code/nuit_info_26",
+    "output": "obj/main.o"
+  },
+  {
+    "file": "src/perso.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-I",
+      "include",
+      "-I",
+      "raylib/include",
+      "-Wall",
+      "-g",
+      "-MMD",
+      "-MP",
+      "-c",
+      "src/perso.c",
+      "-o",
+      "obj/perso.o"
+    ],
+    "directory": "/home/tibosavy/code/nuit_info_26",
+    "output": "obj/perso.o"
+  },
+  {
+    "file": "src/room.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-I",
+      "include",
+      "-I",
+      "raylib/include",
+      "-Wall",
+      "-g",
+      "-MMD",
+      "-MP",
+      "-c",
+      "src/room.c",
+      "-o",
+      "obj/room.o"
+    ],
+    "directory": "/home/tibosavy/code/nuit_info_26",
+    "output": "obj/room.o"
+  },
+  {
+    "file": "src/score.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-I",
+      "include",
+      "-I",
+      "raylib/include",
+      "-Wall",
+      "-g",
+      "-MMD",
+      "-MP",
+      "-c",
+      "src/score.c",
+      "-o",
+      "obj/score.o"
+    ],
+    "directory": "/home/tibosavy/code/nuit_info_26",
+    "output": "obj/score.o"
+  },
+  {
+    "file": "src/shoot.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-I",
+      "include",
+      "-I",
+      "raylib/include",
+      "-Wall",
+      "-g",
+      "-MMD",
+      "-MP",
+      "-c",
+      "src/shoot.c",
+      "-o",
+      "obj/shoot.o"
+    ],
+    "directory": "/home/tibosavy/code/nuit_info_26",
+    "output": "obj/shoot.o"
+  },
+  {
+    "file": "src/ui.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-I",
+      "include",
+      "-I",
+      "raylib/include",
+      "-Wall",
+      "-g",
+      "-MMD",
+      "-MP",
+      "-c",
+      "src/ui.c",
+      "-o",
+      "obj/ui.o"
+    ],
+    "directory": "/home/tibosavy/code/nuit_info_26",
+    "output": "obj/ui.o"
+  }
+]
+>>>>>>> c2a5fd3 (rebase)
